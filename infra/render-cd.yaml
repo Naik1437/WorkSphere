@@ -1,11 +1,11 @@
 # Existing portfolio services only; credentials remain in Render's environment settings.
-# Keep each live source branch and free plan. Deploy only after its CI checks pass.
+# Use each repository's default branch and free plan. Deploy only after its CI checks pass.
 services:
   - type: web
     name: supplysphere-portfolio-demo
     runtime: docker
     repo: https://github.com/Naik1437/SupplySphere
-    branch: deploy/free-cloud-demo-20261204
+    branch: main
     region: oregon
     plan: free
     numInstances: 1
