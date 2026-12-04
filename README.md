@@ -10,7 +10,7 @@ WorkSphere is a multi-tenant SaaS application built for modern engineering and o
 
 - **Live free-tier demo:** [https://worksphere-portfolio-demo.onrender.com](https://worksphere-portfolio-demo.onrender.com) (verified running on Render on 4 December 2026).
 - **Continuous integration:** [GitHub Actions](https://github.com/Naik1437/WorkSphere/actions) runs the repository's existing build, test and security checks.
-- **Continuous deployment configuration:** the connected Render service watches `main` and is configured for **After CI Checks Pass**. A subsequent GitHub-triggered deployment must be verified in Render's deployment history; the initial deployment was separately verified live.
+- **Continuous deployment configuration:** the Render GitHub App has been authorized for this repository; the free service watches `main` with **After CI Checks Pass** enabled. [Latest verified main-branch CI evidence](https://github.com/Naik1437/WorkSphere/actions/runs/47279532573). The initial deployment was verified live; a subsequent GitHub-triggered deployment must be verified in Render's history before claiming end-to-end CD proof.
 - This is a portfolio/demo environment with synthetic data, not a production or regulatory-certified release. The free service can sleep when idle; first requests may be slow. The production-like local/staging limitations documented below still apply.
 
 ## Architecture Overview
