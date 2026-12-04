@@ -1,0 +1,63 @@
+# Existing portfolio services only; credentials remain in Render's environment settings.
+# Keep each live source branch and free plan. Deploy only after its CI checks pass.
+services:
+  - type: web
+    name: supplysphere-portfolio-demo
+    runtime: docker
+    repo: https://github.com/Naik1437/SupplySphere
+    branch: deploy/free-cloud-demo-20261204
+    region: oregon
+    plan: free
+    numInstances: 1
+    dockerfilePath: ./Dockerfile.render
+    dockerContext: .
+    autoDeployTrigger: checksPass
+    renderSubdomainPolicy: enabled
+  - type: web
+    name: fincore-portfolio-demo
+    runtime: docker
+    repo: https://github.com/Naik1437/FinCore
+    branch: master
+    region: oregon
+    plan: free
+    numInstances: 1
+    dockerfilePath: ./Dockerfile.render
+    dockerContext: .
+    autoDeployTrigger: checksPass
+    renderSubdomainPolicy: enabled
+  - type: web
+    name: peoplecore-portfolio-demo
+    runtime: docker
+    repo: https://github.com/Naik1437/PeopleCore
+    branch: main
+    region: oregon
+    plan: free
+    numInstances: 1
+    dockerfilePath: ./Dockerfile.render
+    dockerContext: .
+    autoDeployTrigger: checksPass
+    renderSubdomainPolicy: enabled
+  - type: web
+    name: medicore-portfolio-demo
+    runtime: docker
+    repo: https://github.com/Naik1437/MediCore
+    branch: main
+    region: oregon
+    plan: free
+    numInstances: 1
+    dockerfilePath: ./Dockerfile.render
+    dockerContext: .
+    autoDeployTrigger: checksPass
+    renderSubdomainPolicy: enabled
+  - type: web
+    name: worksphere-portfolio-demo
+    runtime: docker
+    repo: https://github.com/Naik1437/WorkSphere
+    branch: main
+    region: oregon
+    plan: free
+    numInstances: 1
+    dockerfilePath: ./Dockerfile.render
+    dockerContext: .
+    autoDeployTrigger: checksPass
+    renderSubdomainPolicy: enabled
